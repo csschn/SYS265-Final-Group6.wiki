@@ -1,0 +1,11 @@
+# Introduction
+
+The goal of this project is to create a medium-sized enterprise from scratch for a client over a period of four weeks. Our team will demonstrate integration efforts to a client manager as part of user acceptance testing in a series of milestones.
+
+The included VMs can be referenced within this (make link)table, which also includes documentation for each system
+
+## Network Map
+
+## Milestones
+
+## Hostname + IPs and VM Connectivity
