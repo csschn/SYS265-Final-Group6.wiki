@@ -7,4 +7,4 @@ Reference [Hostname + IPs and VM Connectivity](https://github.com/csschn/SYS265-
 ## Redundant ADDS
 
 ## Completed Network Diagram
-Reference [[Network Diagram]]
+Reference [[Network Map]]
