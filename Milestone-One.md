@@ -12,7 +12,7 @@
 ***
 
 ### Redundant ADDS
-
+* Reference [[DC1]] and [[DC2]]
 ***
 
 ### Completed Network Diagram
