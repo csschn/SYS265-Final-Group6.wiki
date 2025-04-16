@@ -13,3 +13,4 @@ The included VMs can be referenced within this (make link)table, which also incl
 * [[Milestone Three/Final]]
 
 ## Hostname + IPs and VM Connectivity
+* [[Hostname + IPs and VM Connectivity]]
