@@ -13,4 +13,4 @@ The included VMs can be referenced within this (make link)table, which also incl
 * [[Milestone Three/Final]]
 
 ## Hostname + IPs and VM Connectivity
-* [[Hostname + IPs and VM Connectivity]]
+* [Hostname + IPs and VM Connectivity](https://github.com/csschn/SYS265-Final-Group6/wiki#hostname--ips-and-vm-connectivity)
