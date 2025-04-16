@@ -8,7 +8,7 @@
 ***
 
 ### AD Domain Join WKS1 and WKS2
-* Reference [[WKS1]] and [[WKS2]]
+* Reference [[W1]] and [[W2]]
 ***
 
 ### Redundant ADDS
