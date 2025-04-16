@@ -5,7 +5,11 @@ The goal of this project is to create a medium-sized enterprise from scratch for
 The included VMs can be referenced within this (make link)table, which also includes documentation for each system
 
 ## Network Map
+* [[Network Map]]
 
 ## Milestones
+* [[Milestone One]]
+* [[Milestone Two]]
+* [[Milestone Three/Final]]
 
 ## Hostname + IPs and VM Connectivity
