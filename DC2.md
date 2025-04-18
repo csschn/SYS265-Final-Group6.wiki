@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Configuration of Domain Controller 2
 
 1. Open configuration with sconfig
