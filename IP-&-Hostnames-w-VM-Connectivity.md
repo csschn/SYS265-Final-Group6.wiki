@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Hostnames + IPs for each box
 
 | VM | Hostname | IP Addresses| OS |
