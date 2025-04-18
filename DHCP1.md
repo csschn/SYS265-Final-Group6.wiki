@@ -1,3 +1,5 @@
+[[Home]]
+
 # Milestone 1
 ## Configuration
 
