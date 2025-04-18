@@ -1,3 +1,5 @@
+[[Home]]
+
 # Milestone 1
 ## Configuration
 _Following the same configuration as dhcp01._
