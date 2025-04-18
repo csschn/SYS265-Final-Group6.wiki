@@ -1,3 +1,5 @@
+[[Home]]
+
 # Docker01
 Docker01 is a Ubuntu system that will connect to the domain and be hosted with Docker.
 
