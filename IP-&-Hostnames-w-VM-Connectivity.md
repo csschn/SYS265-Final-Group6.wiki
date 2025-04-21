@@ -25,4 +25,4 @@
 ![{EDB9E881-5D98-44AE-AAC6-D5001797D2E5}](https://github.com/user-attachments/assets/96aefc67-70e8-45d4-bbfc-00e011ae0b21)
 
 
-[Main page](https://github.com/lizzy9596/SYS265Final/wiki)
+
