@@ -20,3 +20,14 @@
 3. After configuring, make sure that the connection is turned on!!
 
 ## DHCP Service
+| Scope |
+| ----------------- |
+| 192.168.1.150 - 192.168.1.176 |
+
+1. Install DHCP using: 
+`yum -y install dhcp`
+
+2. Enable DHCP to start on system startup using:
+`systemctl enable dhcpd`
+
+3. Open DHCP config at /etc/dhcp/dhcpd.conf
