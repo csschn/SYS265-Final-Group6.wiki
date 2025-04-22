@@ -19,7 +19,4 @@
 2. After configuring change the hostname to dhcp01-group6.group6.local
 3. After configuring, make sure that the connection is turned on!!
 
-### Users
-1. Create a new user with `sudo adduser group6`
-2. Set the password using `sudo passwd group6`
-3. Add the user to the wheel group, `sudo usermod -aG wheel group6`
+## DHCP Service
