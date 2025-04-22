@@ -1,5 +1,14 @@
 [[Home]]
 
+## System Information
+| Users |
+| ------------ |
+| group6 |
+
+| IP Address | Hostname |
+| ------------ | ------------ |
+| 172.16.1.5 | docker01-group6 |
+
 # Docker01
 Docker01 is a Ubuntu system that will connect to the domain and be hosted with Docker.
 
