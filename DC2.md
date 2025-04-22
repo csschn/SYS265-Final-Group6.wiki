@@ -1,5 +1,15 @@
 [[Home]]
 
+## System Information
+| Users |
+| ------------ |
+| [Domain Users] |
+| Administrator |
+
+| IP Address | Hostname |
+| ------------ | ------------ |
+| 172.16.1.13 | dc02-group6 |
+
 ## Configuration of Domain Controller 2
 
 1. Open configuration with sconfig
