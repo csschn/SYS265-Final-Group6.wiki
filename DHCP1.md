@@ -1,6 +1,15 @@
 [[Home]]
 
-# Milestone 1
+## System Information
+| Users |
+| ------------ |
+| group6 |
+| deployer |
+
+| IP Address | Hostname |
+| ------------ | ------------ |
+| 172.16.1.10 | dhcp01-group6 |
+
 ## Configuration
 
 ### Network:
