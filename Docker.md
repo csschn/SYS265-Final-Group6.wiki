@@ -3,8 +3,6 @@
 # Docker01
 Docker01 is a Ubuntu system that will connect to the domain and be hosted with Docker.
 
-# Milestone 1
-
 ## Configuration
 
 For the network configuration we followed these steps:
