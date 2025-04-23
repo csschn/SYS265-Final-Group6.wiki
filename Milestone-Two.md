@@ -16,6 +16,7 @@
 
 ### Configured Ansible Nodes
 * Reference 
+To start configuring the ansible nodes, DHCP1, DHCp2,  
 
 ***
 
