@@ -23,8 +23,6 @@ For the network configuration we followed these steps:
 
 3. Save the changes and apply with sudo netplan apply.
 
-![image](https://github.com/user-attachments/assets/5175959b-4326-46b9-b31f-da7c8a0b606c)
-
 Next, to create a new user with elevated privileges:
 1. Create a new user with 'sudo adduser group6'
 2. Set the password 'passwd group6'
