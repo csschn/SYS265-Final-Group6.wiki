@@ -11,3 +11,4 @@ Then added the Docker repository to APT sources
 I then installed docker with `sudo apt update`
 ![image](https://github.com/user-attachments/assets/3e5d0258-d75e-4351-96f6-a6d11ea9561c)
 
+For the application we decided to use nextcloud. 
