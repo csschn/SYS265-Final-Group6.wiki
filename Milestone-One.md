@@ -5,7 +5,7 @@
 ***
 
 ### System Routing
-* Reference [Hostname + IPs and VM Connectivity](https://github.com/csschn/SYS265-Final-Group6/wiki#hostname--ips-and-vm-connectivity)
+* Reference [Hostname + IPs and VM Connectivity](https://github.com/csschn/SYS265-Final-Group6/wiki/IP-&-Hostnames-w-VM-Connectivity)
 
 ***
 
