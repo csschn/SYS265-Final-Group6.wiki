@@ -26,7 +26,7 @@ To start configuring the ansible nodes, DHCP1, DHCp2,
 ***
 
 ### MGMT02 is Configured
-* Reference 
+* Reference [MGMT02 Configurations](https://github.com/csschn/SYS265-Final-Group6/wiki/MGMT2)
 
 ***
 
