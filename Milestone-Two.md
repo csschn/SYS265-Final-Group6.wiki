@@ -21,7 +21,7 @@ To start configuring the ansible nodes, DHCP1, DHCp2,
 ***
 
 ### Domain Joined Util
-* Reference 
+* Reference [Util being joined on group6.local](https://github.com/csschn/SYS265-Final-Group6/wiki/Util#domain-joined)
 
 ***
 
