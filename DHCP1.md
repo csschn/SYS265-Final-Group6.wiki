@@ -31,3 +31,10 @@
 `systemctl enable dhcpd`
 
 3. Open DHCP config at /etc/dhcp/dhcpd.conf
+
+### dhcpd.conf
+
+Below is the details for our DHCP server on our dhcp1 box. This shows the IPv4 scope, the domain server that is attached to said DHCP server, and more.
+
+![image](https://github.com/user-attachments/assets/d4faa206-6516-4953-9779-04d522b18668)
+
