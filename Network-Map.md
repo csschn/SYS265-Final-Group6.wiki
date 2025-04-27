@@ -1,3 +1,4 @@
 [[Home]]
 
-![image](https://github.com/user-attachments/assets/65154e2e-d9ce-4e0b-bc94-5fc701cce00f)
+
+![Updated Network Diagram](https://github.com/user-attachments/assets/7705bb8f-19c9-44d1-8ffe-16954e469fee)
