@@ -10,7 +10,7 @@
 ***
 
 ### Configured Ansible Controller
-* Reference 
+* Reference Video for demonstration of SSH keys and deployer
 
 ***
 
